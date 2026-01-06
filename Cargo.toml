@@ -1,0 +1,16 @@
+[package]
+name = "randomware-gui"
+version = "0.4.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.26"
+egui = "0.26"
+walkdir = "2"
+rayon = "1.10"
+crossbeam-channel = "0.5"
+sha2 = "0.10"
+hex = "0.4"
+dirs = "5"
+aes-gcm = "0.10"
+rand = "0.8"
